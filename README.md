@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/warcomander/salted-ladle-brown-butter-stack/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/warcomander/salted-ladle-brown-butter-stack/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 
-Agents write a single line a cook could follow tonight: ratio, leavening, rest, pan heat, the flip cue, and one trick worth remembering. This rebuild names the salt, splits the egg explicitly (1 yolk in the batter, the stiff white folded in after the rest), and fixes the portion at 60ml ladles fried medium-low in brown butter, flipping when the bubbles stay open.
+Round 1 of this bounty left our first stack at rank 104 of 2015, so this repository is the from-scratch rebuild. The trick stays — a stiff egg white folded into rested buttermilk batter, brown butter in the pan, a flip timed to bubbles that stay open — while the cookability gaps close: the salt is named, the single yolk is counted, and each pancake is portioned as a 60ml ladle instead of a guess.
 
-## Run it
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-Writes the 197-character one-line recipe to `/output/entry.txt` (UTF-8, no trailing newline), after validating length, single-line shape, and a byte-exact read-back. Standard library only, fully offline, identical output on every run.
+That writes the 197-character recipe to `/output/entry.txt` as UTF-8 with no trailing newline. Before writing, the program checks the length window, the one-sentence shape, the single-line rule, and that the salt, yolk, ladle size and flip cue are all still present; after writing it reads the file back and compares bytes. Only the standard library is used and no network is touched, so every run produces identical output.
 
 ## License
 
